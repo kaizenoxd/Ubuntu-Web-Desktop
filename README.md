@@ -1,140 +1,122 @@
-<div align="center">
+<!-- Draft written for the repo owner. Replace the <placeholders> before committing. -->
 
-<img src="banner-light.png#gh-dark-mode-only" alt="Ubuntu Web Desktop Banner" width="550">
-<img src="banner-dark.png#gh-light-mode-only" alt="Ubuntu Web Desktop Banner" width="550">
+<p align="center">
+  <img src="banner-dark.png#gh-dark-mode-only" alt="Ubuntu Web Desktop" width="100%">
+  <img src="banner-light.png#gh-light-mode-only" alt="Ubuntu Web Desktop" width="100%">
+</p>
 
-<br><br>
+<h1 align="center">Ubuntu Web Desktop</h1>
 
-<code>🚧 Status: In Development</code> &nbsp;•&nbsp; <code>⚡ HTML5 | CSS3 | Vanilla JS</code>
+<p align="center">
+  A replica of <b>Ubuntu 26.10 "Stonking Stingray"</b> that runs entirely in your browser.<br>
+  GNOME&nbsp;51 look and feel, the Yaru theme, a working terminal, and 40+ apps, all in <b>one HTML file</b>.
+</p>
 
-</div>
+<p align="center">
+  <img alt="Status" src="https://img.shields.io/badge/status-in%20development-orange">
+  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-26.10-E95420?logo=ubuntu&logoColor=white">
+  <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-none-brightgreen">
+  <img alt="Made with" src="https://img.shields.io/badge/HTML%20·%20CSS%20·%20vanilla%20JS-informational">
+</p>
 
+> **Unofficial.** This is a fan-made tribute and simulation. It is not made by, affiliated with, or endorsed by Canonical or the Ubuntu project. Nothing here installs or changes anything on your real computer. See [Disclaimer & credits](#disclaimer--credits).
 
+---
 
+## ✨ Try it
 
-<div align="center">
+1. Download **`index.html`** (or clone the repo).
+2. Open it in a desktop browser (Chrome, Edge, Firefox). No server, no install, no internet needed.
+3. Press **F11** for a full-screen desktop.
 
-<img src=".github/assets/overview_white_text_transparent.png#gh-dark-mode-only" alt="Overview" width="450">
-<img src=".github/assets/overview_black_text_transparent.png#gh-light-mode-only" alt="Overview" width="450">
+> The file is around 16 MB because the wallpapers, icons and a small video-conversion helper are embedded in it. That is what keeps it a single file.
 
-<br><br>
+Live demo: `https://<your-new-username>.github.io/Ubuntu-Web-Desktop/` *(update this link after you rename your account; GitHub Pages addresses do not redirect)*
 
-</div>
+---
 
+## 🖥️ What is in it
 
+**The desktop**
+- Top bar with Activities, clock/calendar, quick settings (Wi-Fi, Bluetooth, sound, power) and notifications
+- Dock with running-app indicators, Activities overview with search, workspaces, hot corner
+- Window manager: drag, resize, tile left/right, maximise, minimise, Alt+Tab switcher
+- Light and dark styles, accent colours, wallpapers (including the Stonking Stingray default), lock screen and login
+- Desktop icons on a grid
 
+**Terminal**: 200+ command names, tab completion, history, pipes and redirects, `vim`, `nano`, `less`, `man`, `apt`/`snap` simulation, `neofetch`, and a few easter eggs. `Ctrl+Alt+T` opens it.
 
-**Ubuntu Web Desktop** brings the look, feel, and command-line workflow of **Ubuntu 26.04 LTS (GNOME + Yaru Dark)** straight into your web browser—with **zero external frameworks, zero build tools, and zero dependencies**.
+**Apps**
 
-```text
-╭──────────────────────────────────────────────────────────╮
-│  ● ● ●   ubuntu@ubuntu: ~                                │
-├──────────────────────────────────────────────────────────┤
-│  $ neofetch                                              │
-│  OS: Ubuntu 26.04 LTS x86_64 (Web Replica)               │
-│  DE: GNOME Shell + Yaru-dark                             │
-│  Terminal: Interactive + vim & nano built-in             │
-╰──────────────────────────────────────────────────────────╯
-```
+| Area | Apps |
+|---|---|
+| Files & system | Files (with image and video thumbnails, trash), Settings (24 panels), Software Updater, **App Center**, Disk Usage Analyzer, Resources, Help |
+| Internet & mail | Firefox-style Browser, Thunderbird Mail, Calendar |
+| Media | Video Player (with a built-in converter), Rhythmbox (playlists), Sound Recorder, Camera, Image Viewer |
+| Utilities | Terminal, Text Editor, Calculator, Clocks, Weather, Characters, Fonts, Archive Manager (zip) |
+| Games | Mines, Sudoku, Solitaire (Klondike, FreeCell, Spider) |
+| Install from the App Center | VLC, GIMP, Inkscape, Krita, Blender, Audacity, OBS Studio, Spotify, Steam, Discord, Slack, Telegram, Visual Studio Code, LibreOffice and more |
 
+Your files, settings and installed apps are saved in your browser's local storage, so they are still there next time. Nothing is ever uploaded.
 
+---
 
-<div align="center">
+## 📝 Changelog
 
-<img src=".github/assets/updates_white_text_transparent.png#gh-dark-mode-only" alt="Updates" width="450">
-<img src=".github/assets/updates_black_text_transparent.png#gh-light-mode-only" alt="Updates" width="450">
+### v1.5 · "Stonking Stingray" *(latest)*
+- **Now Ubuntu 26.10 "Stonking Stingray"** (Linux 7.3, GNOME 51). Settings → About, `os-release`, `lsb_release`, `uname`, `hostnamectl`, `neofetch`, `apt`, the login screen, the Updater and Help all agree. Saved systems are migrated automatically and your own edits are kept.
+- **New App Center**, rebuilt to match the real one: sidebar (Explore, Featured, Productivity, Development, Games, Manage, Add-ons, About), banners, a 20-category grid, app bundles, search, app pages with install/remove, update management, light/dark and a narrow layout. Uses the official App Center icon with a clean transparent cut-out.
+- **Games**: Mines, Sudoku, and Solitaire (Klondike, FreeCell, Spider) with undo, hints, statistics and save/restore.
+- **Weather**, **Characters** and **Fonts** apps.
+- **Camera** and a **Rhythmbox** upgrade (playlists), as promised in the last roadmap.
+- Desktop icons snap to a grid.
+- Fix: Activities search "in App Center" and "on Google" now carry what you typed.
 
-<br><br>
+### v1.4 · Sound + Archive Update
+- Sound Recorder (voice recording), Archive Manager, zip uploads
 
-</div>
+### v1.3 · Thumbnails
+- Image and video thumbnails in Files
 
+---
 
-```text
-● ● ●   changelog.log — ubuntu@ubuntu: ~
-────────────────────────────────────────────────────────────
+## 🗺️ Roadmap
 
-[v1.4] Sound + Archive Update 
-+ New App: Sound Recorder & Archive Manager
-+ Record your own voice in Sound Recorder
-+ You can upload Zip FIles in your Main Computer! All Files or anything!!!
+- [x] Terminal, Files, Settings, Browser, Calculator, Text Editor
+- [x] Media Player, Sound Recorder, Camera, Archive Manager
+- [x] Games, Weather, Characters, Fonts
+- [x] App Center
+- [ ] Maps
+- [ ] Desktop: icon size, sort order, change background from the desktop menu
+- [ ] Files: sort by duration, thumbnail cache
+- [ ] Video Player: play while converting
+- [ ] Sound Recorder: trim, system audio
+- [ ] Archive Manager: 7z and RAR
+- [ ] Real Writer, Calc, Impress, Draw, Math and Papers (they open as placeholders today)
 
-[v1.3] New Files Thumbnail Update [Late Update]
-+ Video Files Thumbnail is visible!
-+ Image Files Thumbnail is visible!
+## ⚠️ Known limits
 
-[Next] Coming Soon...
-Camera & RhythmBox Upgrade
-```
+- It is a simulation. The terminal, `apt`, the networking commands and the App Center install flow do not touch a real system or the internet.
+- The App Center catalogue is small, so many categories are empty.
+- Browser apps are a mock-up. Open the real site in your own browser for the real thing.
+- Desktop browsers work best. Phones get a narrow layout, but this is a desktop experience.
 
+---
 
+## 💬 Community
 
-<div align="center">
+- Discord: `<your Discord invite>`
+- YouTube: `<your channel>`
+- Twitch: `<your channel>`
 
-<img src=".github/assets/techstack_white_text_transparent.png#gh-dark-mode-only" alt="TechStack" width="450">
-<img src=".github/assets/techstack_black_text_transparent.png#gh-light-mode-only" alt="TechStack" width="450">
+Issues and ideas are welcome, so please open one.
 
-<br><br>
+## Disclaimer & credits
 
-</div>
+Ubuntu, the Ubuntu logo and App Center are trademarks of Canonical Ltd. Yaru, GNOME and the other apps and names mentioned belong to their respective projects and owners. This project only imitates their look for fun, learning and demonstration. Wallpapers and icons keep the licences they were published under. If you are a rights holder and want something changed or removed, please open an issue.
 
-```text
-├── index.html   ──► Complete Desktop UI, Stylesheet (CSS3), & OS Logic (Vanilla JS)
-```
+Built by **<your name>** with vanilla HTML, CSS and JavaScript.
 
-* **Markup:** Semantic HTML5
-* **Styling:** Custom CSS3 (Flexbox, Grid, GNOME/Yaru theming, custom animations)
-* **Logic:** Pure Vanilla JavaScript (Window state manager, virtual shell parser, audio engine)
+## License
 
-
-
-<div align="center">
-
-<img src=".github/assets/roadmap_white_text_transparent.png#gh-dark-mode-only" alt="RoadMaps" width="450">
-<img src=".github/assets/roadmap_white_text_transparent.png#gh-light-mode-only" alt="RoadMaps" width="450">
-
-<br><br>
-
-</div>
-
-* [x] GNOME Desktop layout, Dock, Top Bar & Activities Overview
-* [x] Interactive Terminal with 100+ commands & Tab completion
-* [x] Working `vim` and `nano` terminal editors
-* [x] Settings & File Manager UI + Media Player
-* [x] Deep interactive file system & folder navigation
-* [x] Additional built-in apps (Browser, Calculator, Text Editor)
-* [x] More terminal Easter eggs & system utilities
-
-
-
-<div align="center">
-
-<img src=".github/assets/runlocally_white_text_transparent.png#gh-dark-mode-only" alt="RunLocally" width="450">
-<img src=".github/assets/runlocally_black_text_transparent.png#gh-light-mode-only" alt="RunLocally" width="450">
-
-<br><br>
-
-</div>
-
-Want to run or inspect the code offline?
-
-1. **Clone or Download** `index.html` from this repository.
-2. **Open** `index.html` in any modern desktop web browser (Chrome, Firefox, Edge, Brave).
-3. *(Optional)* Press `F11` for an immersive full-screen Ubuntu experience!
-
-
-<div align="center">
-
-<b>Crafted with ❤️ over 3–5 months by <a href="https://github.com">@Windowra</a></b>
-<br><br>
-
-<a href="https://discord.com/invite/RqKqNBgk6a"><img src=".github/assets/discord_icon_transparent.png" alt="Discord" width="33" align="absmiddle"></a> &nbsp;&nbsp; <a href="https://youtube.com/@KaizenoXD"><img src=".github/assets/youtube_icon_transparent.png" alt="YouTube" width="33" align="absmiddle"></a> &nbsp;&nbsp; <a href="https://twitch.tv/kaizeno_xd"><img src=".github/assets/twitch_icon_transparent.png" alt="Twitch" width="33" align="absmiddle"></a>
-
-</div>
-
-
-
-
-
-
-
-</div>
+`<choose one>`. No licence is set yet, which means other people cannot legally reuse the code. MIT is a common choice for a project like this.

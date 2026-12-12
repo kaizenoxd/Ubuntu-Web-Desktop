@@ -1,8 +1,10 @@
-<!-- Draft written for the repo owner. Replace the <placeholders> before committing. -->
-
 <p align="center">
-  <img src="banner-dark.png#gh-dark-mode-only" alt="Ubuntu Web Desktop" width="100%">
-  <img src="banner-light.png#gh-light-mode-only" alt="Ubuntu Web Desktop" width="100%">
+  <picture>
+    <!-- banner-light.png has WHITE lettering (for dark backgrounds); banner-dark.png has BLACK lettering (for light backgrounds) -->
+    <source media="(prefers-color-scheme: dark)" srcset="banner-light.png">
+    <source media="(prefers-color-scheme: light)" srcset="banner-dark.png">
+    <img src="banner-dark.png" alt="Ubuntu Web Desktop" width="100%">
+  </picture>
 </p>
 
 <h1 align="center">Ubuntu Web Desktop</h1>

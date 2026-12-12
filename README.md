@@ -107,9 +107,9 @@ Your files, settings and installed apps are saved in your browser's local storag
 
 ## 💬 Community
 
-- Discord: `<your Discord invite>`
-- YouTube: `<your channel>`
-- Twitch: `<your channel>`
+- Discord: `https://discord.gg/zpmEa57r54`
+- YouTube: `https://www.youtube.com/@KaizenoXD`
+- Twitch: `https://www.twitch.tv/kaizeno_xd`
 
 Issues and ideas are welcome, so please open one.
 

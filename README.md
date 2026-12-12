@@ -33,7 +33,7 @@
 
 > The file is around 16 MB because the wallpapers, icons and a small video-conversion helper are embedded in it. That is what keeps it a single file.
 
-Live demo: `https://<your-new-username>.github.io/Ubuntu-Web-Desktop/` *(update this link after you rename your account; GitHub Pages addresses do not redirect)*
+Live demo: `https://kaizenoxd.github.io/Ubuntu-Web-Desktop/`
 
 ---
 

@@ -11,7 +11,7 @@
 
 <p align="center">
   A replica of <b>Ubuntu 26.10 "Stonking Stingray"</b> that runs entirely in your browser.<br>
-  GNOME&nbsp;51 look and feel, the Yaru theme, a working terminal, and 40+ apps, all in <b>one HTML file</b>.
+  GNOME&nbsp;51 look and feel, the Yaru theme, a working terminal, 40+ apps, and a <b>step-by-step installer</b>, all in <b>one HTML file</b>.
 </p>
 
 <p align="center">
@@ -29,11 +29,36 @@
 
 1. Download **`index.html`** (or clone the repo).
 2. Open it in a desktop browser (Chrome, Edge, Firefox). No server, no install, no internet needed.
-3. Press **F11** for a full-screen desktop.
+3. Press **F11** for a full-screen experience.
+4. The first time you open it you start at the **GRUB** boot menu, like a real Ubuntu install disc. Choose **Try or Install Ubuntu**, then either try the live desktop or run the installer (see [The installer](#-the-installer)).
 
 > The file is around 16 MB because the wallpapers, icons and a small video-conversion helper are embedded in it. That is what keeps it a single file.
 
 Live demo: `https://kaizenoxd.github.io/Ubuntu-Web-Desktop/`
+
+---
+
+## 💿 The installer
+
+A literal Ubuntu installation, modelled on the real 26.04 installer, from power-on to first login:
+
+1. **GRUB** menu: Try or Install Ubuntu, Boot from next volume, UEFI Firmware Settings (arrow keys, `Enter`, `e` to edit, `c` for a `grub>` prompt)
+2. Boot log, then **Welcome to Ubuntu**
+3. Language, keyboard layout, internet connection
+4. **Try or install Ubuntu**. *Try* gives you a live desktop with an "Install Ubuntu 26.10" icon, and nothing is saved.
+5. Type of installation, applications (default or extended), optimise your computer (third-party software and media codecs)
+6. Disk setup, encryption and file system (ext4, LVM, ZFS)
+7. **Create your account**: name, computer name, username, password, "require my password to log in"
+8. **Select your timezone** on a clickable world map
+9. Ready to install, then the install progress with the slideshow and a log you can open
+10. Restart, remove the installation medium, press `Enter`, and log in as the user you just created
+
+Your answers are applied for real: the username, home folder, computer name, timezone, password check, installed apps and auto-login all follow what you chose. To start over, use **Settings → About → Reinstall Ubuntu…**.
+
+| Add to the address | Does |
+|---|---|
+| `?install` | Always start at GRUB and the installer, even if a system is already saved |
+| `?noinstall` | Skip the installer and go straight to the desktop |
 
 ---
 
@@ -43,7 +68,7 @@ Live demo: `https://kaizenoxd.github.io/Ubuntu-Web-Desktop/`
 - Top bar with Activities, clock/calendar, quick settings (Wi-Fi, Bluetooth, sound, power) and notifications
 - Dock with running-app indicators, Activities overview with search, workspaces, hot corner
 - Window manager: drag, resize, tile left/right, maximise, minimise, Alt+Tab switcher
-- Light and dark styles, accent colours, wallpapers (including the Stonking Stingray default), lock screen and login
+- Light and dark styles, accent colours, wallpapers (including the Stonking Stingray default), lock screen and login with the password you set in the installer
 - Desktop icons on a grid
 
 **Terminal**: 200+ command names, tab completion, history, pipes and redirects, `vim`, `nano`, `less`, `man`, `apt`/`snap` simulation, `neofetch`, and a few easter eggs. `Ctrl+Alt+T` opens it.
@@ -65,7 +90,15 @@ Your files, settings and installed apps are saved in your browser's local storag
 
 ## 📝 Changelog
 
-### v1.5 · "Stonking Stingray" *(latest)*
+### v1.6 · Installer Update *(latest)*
+- **A full installer**, from the GRUB menu to the first login. See [The installer](#-the-installer). It runs in a live session, installs with a progress slideshow, restarts through a shutdown screen, and boots into the system you configured.
+- **Real accounts**: the password you choose is required at login and on the lock screen (a wrong one shakes the box). Pick "Require my password" off to auto-login instead.
+- **Timezone map** with country shading, a location pin, and place or timezone search. The zone shows in Settings → Date & Time.
+- **Try Ubuntu** gives a live session that saves nothing. **Reinstall Ubuntu…** in Settings → About starts the installer again.
+- The official Stonking Stingray mascot is used throughout the installer.
+- Fix: the browser tab now says "Ubuntu 26.10" and shows the Ubuntu icon (it still had the 26.04 name).
+
+### v1.5 · "Stonking Stingray"
 - **Now Ubuntu 26.10 "Stonking Stingray"** (Linux 7.3, GNOME 51). Settings → About, `os-release`, `lsb_release`, `uname`, `hostnamectl`, `neofetch`, `apt`, the login screen, the Updater and Help all agree. Saved systems are migrated automatically and your own edits are kept.
 - **New App Center**, rebuilt to match the real one: sidebar (Explore, Featured, Productivity, Development, Games, Manage, Add-ons, About), banners, a 20-category grid, app bundles, search, app pages with install/remove, update management, light/dark and a narrow layout. Uses the official App Center icon with a clean transparent cut-out.
 - **Games**: Mines, Sudoku, and Solitaire (Klondike, FreeCell, Spider) with undo, hints, statistics and save/restore.
@@ -88,7 +121,9 @@ Your files, settings and installed apps are saved in your browser's local storag
 - [x] Media Player, Sound Recorder, Camera, Archive Manager
 - [x] Games, Weather, Characters, Fonts
 - [x] App Center
+- [x] Installer (GRUB, live session, setup pages, first boot)
 - [ ] Maps
+- [ ] Installer: translated languages, and a top-bar clock that follows the chosen timezone
 - [ ] Desktop: icon size, sort order, change background from the desktop menu
 - [ ] Files: sort by duration, thumbnail cache
 - [ ] Video Player: play while converting
@@ -98,7 +133,9 @@ Your files, settings and installed apps are saved in your browser's local storag
 
 ## ⚠️ Known limits
 
-- It is a simulation. The terminal, `apt`, the networking commands and the App Center install flow do not touch a real system or the internet.
+- It is a simulation. The terminal, `apt`, the networking commands, the App Center install flow and the installer do not touch a real system or the internet. Nothing is partitioned or written to your disks.
+- **Do not use a real password in the installer.** It is stored in your browser as a simple salted hash, which is fine for a demo and not real security.
+- Installer: choosing another language is recorded but the interface stays in English. Manual partitioning, Active Directory and Autoinstall show an explanatory dialog. The top-bar clock follows your browser's timezone.
 - The App Center catalogue is small, so many categories are empty.
 - Browser apps are a mock-up. Open the real site in your own browser for the real thing.
 - Desktop browsers work best. Phones get a narrow layout, but this is a desktop experience.
@@ -115,7 +152,7 @@ Issues and ideas are welcome, so please open one.
 
 ## Disclaimer & credits
 
-Ubuntu, the Ubuntu logo and App Center are trademarks of Canonical Ltd. Yaru, GNOME and the other apps and names mentioned belong to their respective projects and owners. This project only imitates their look for fun, learning and demonstration. Wallpapers and icons keep the licences they were published under. If you are a rights holder and want something changed or removed, please open an issue.
+Ubuntu, the Ubuntu logo and App Center are trademarks of Canonical Ltd. Yaru, GNOME and the other apps and names mentioned belong to their respective projects and owners. This project only imitates their look for fun, learning and demonstration. The Stonking Stingray mascot is Canonical's artwork. The installer's other illustrations were drawn for this project, and its world map is built from Natural Earth data. Wallpapers and icons keep the licences they were published under. If you are a rights holder and want something changed or removed, please open an issue.
 
 Built by **<your name>** with vanilla HTML, CSS and JavaScript.
 

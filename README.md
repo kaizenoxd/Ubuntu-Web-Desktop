@@ -154,8 +154,8 @@ Issues and ideas are welcome, so please open one.
 
 Ubuntu, the Ubuntu logo and App Center are trademarks of Canonical Ltd. Yaru, GNOME and the other apps and names mentioned belong to their respective projects and owners. This project only imitates their look for fun, learning and demonstration. The Stonking Stingray mascot is Canonical's artwork. The installer's other illustrations were drawn for this project, and its world map is built from Natural Earth data. Wallpapers and icons keep the licences they were published under. If you are a rights holder and want something changed or removed, please open an issue.
 
-Built by **<your name>** with vanilla HTML, CSS and JavaScript.
+Built by **Kaizeno** with vanilla HTML, CSS and JavaScript.
 
 ## License
 
-`<choose one>`. No licence is set yet, which means other people cannot legally reuse the code. MIT is a common choice for a project like this.
+Released under the [MIT License](LICENSE). The Ubuntu name and logo, the Stonking Stingray mascot and other third-party material stay the property of their owners (see Disclaimer & credits above).

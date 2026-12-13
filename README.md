@@ -67,7 +67,7 @@ Your answers are applied for real: the username, home folder, computer name, tim
 A GNOME Maps style app that works **offline and online**.
 
 - **Built-in world map** (no internet needed): drag, zoom, country names, about 6,000 cities and every capital, a scale bar, and search. Zooms to about city level.
-- **Street Map and Satellite layers** (online): real street and aerial tiles, with a dark map in the dark style. If the tiles cannot load, Maps falls back to the built-in map and says so.
+- **Street Map and Satellite layers** (online): real street (Esri World Street Map) and aerial tiles, with a dark map in the dark style (the street tiles are inverted on the fly). When the page is hosted on a website, an OpenStreetMap layer is offered too. If the tiles cannot load, Maps falls back to the built-in map and says so.
 - **Search** for places, cities, countries and coordinates. Online it also finds streets, addresses and businesses.
 - **Place card** with the local time, population, coordinates, **Favorites** (star), share link, and a shortcut to Weather.
 - **Directions** by car, bike or on foot, with turn-by-turn steps, `km` or `mi`, and a straight-line estimate when you are offline.
@@ -154,7 +154,7 @@ Your files, settings and installed apps are saved in your browser's local storag
 
 - It is a simulation. The terminal, `apt`, the networking commands, the App Center install flow and the installer do not touch a real system or the internet. Nothing is partitioned or written to your disks.
 - **Do not use a real password in the installer.** It is stored in your browser as a simple salted hash, which is fine for a demo and not real security.
-- Maps: the street map, satellite imagery, place search and road directions use free online services (CARTO and OpenStreetMap-based tiles, Esri imagery, Photon search, OSRM routing). They need internet, can rate-limit, and receive the places you view and search for while you are online. The built-in map and straight-line directions work offline.
+- Maps: the street map, satellite imagery, place search and road directions use free online services (Esri street and imagery tiles, OpenStreetMap tiles when hosted, Photon search, OSRM routing). They need internet, can rate-limit, can change their terms at any time (a popular free map provider recently started requiring an API key), and and receive the places you view and search for while you are online. The built-in map and straight-line directions work offline.
 - Maps: the built-in map has country and city detail only. Local time on a place card is estimated from the nearest time zone.
 - Installer: choosing another language is recorded but the interface stays in English. Manual partitioning, Active Directory and Autoinstall show an explanatory dialog. The top-bar clock follows your browser's timezone.
 - The App Center catalogue is small, so many categories are empty.
@@ -173,7 +173,7 @@ Issues and ideas are welcome, so please open one.
 
 ## Disclaimer & credits
 
-Ubuntu, the Ubuntu logo and App Center are trademarks of Canonical Ltd. Yaru, GNOME and the other apps and names mentioned belong to their respective projects and owners. This project only imitates their look for fun, learning and demonstration. The Stonking Stingray mascot is Canonical's artwork. The installer's other illustrations were drawn for this project, and its world map is built from Natural Earth data. Map data: © OpenStreetMap contributors, street tiles © CARTO, satellite imagery © Esri, search by Photon (komoot), routing by OSRM (FOSSGIS). The built-in map uses Natural Earth (public domain) and GeoNames (CC BY 4.0). Wallpapers and icons keep the licences they were published under. If you are a rights holder and want something changed or removed, please open an issue.
+Ubuntu, the Ubuntu logo and App Center are trademarks of Canonical Ltd. Yaru, GNOME and the other apps and names mentioned belong to their respective projects and owners. This project only imitates their look for fun, learning and demonstration. The Stonking Stingray mascot is Canonical's artwork. The installer's other illustrations were drawn for this project, and its world map is built from Natural Earth data. Map data: © OpenStreetMap contributors, street tiles and satellite imagery © Esri, search by Photon (komoot), routing by OSRM (FOSSGIS). The built-in map uses Natural Earth (public domain) and GeoNames (CC BY 4.0). Wallpapers and icons keep the licences they were published under. If you are a rights holder and want something changed or removed, please open an issue.
 
 Built by **Kaizeno** with vanilla HTML, CSS and JavaScript.
 

@@ -83,7 +83,8 @@ A GNOME Maps style app that works **offline and online**.
 - Dock with running-app indicators, Activities overview with search, workspaces, hot corner
 - Window manager: drag, resize, tile left/right, maximise, minimise, Alt+Tab switcher
 - Light and dark styles, accent colours, wallpapers (including the Stonking Stingray default), lock screen and login with the password you set in the installer
-- Desktop icons on a grid
+- Desktop icons on a grid, with Small / Standard / Large sizes, **Arrange By** (name, date, type, size), **Keep Arranged**, and a choice of which corner new icons start from (Settings → Ubuntu Desktop → Desktop Icons)
+- **Change Background…** and **Set as Background** (right-click a picture on the desktop or in Files)
 
 **Terminal**: 200+ command names, tab completion, history, pipes and redirects, `vim`, `nano`, `less`, `man`, `apt`/`snap` simulation, `neofetch`, and a few easter eggs. `Ctrl+Alt+T` opens it.
 
@@ -104,7 +105,14 @@ Your files, settings and installed apps are saved in your browser's local storag
 
 ## 📝 Changelog
 
-### v1.7 · Maps Update *(latest)*
+### v1.8 · Desktop Update *(latest)*
+- **Desktop icon size**: Small, Standard or Large, in Settings → Ubuntu Desktop → Desktop Icons. The grid, icons, thumbnails and labels all scale.
+- **Arrange By…** on the desktop menu: Name, Name (Descending), Modified Time, Type and Size. **Keep Arranged…** keeps new and renamed files in order, and **Sort Home/Drives/Trash…** sorts Home in with the rest.
+- **New icons alignment**: Top left, Top right, Bottom left or Bottom right.
+- **Set as Background** for pictures, from the desktop and from Files. **Desktop Icons Settings** is in the desktop menu.
+- Fix: Maps street tiles now come from Esri (key-free), because the old free provider started requiring an API key. See v1.7 below.
+
+### v1.7 · Maps Update
 - **New Maps app.** See the Maps section above. A built-in offline world map, optional street and satellite layers, search, place cards, favorites, directions, units, and keyboard shortcuts.
 - `gnome-maps` and `gnome-maps <place>` work in the terminal.
 
@@ -143,7 +151,8 @@ Your files, settings and installed apps are saved in your browser's local storag
 - [x] Maps
 - [ ] Maps: public-transit directions, rotating the map, saved offline areas
 - [ ] Installer: translated languages, and a top-bar clock that follows the chosen timezone
-- [ ] Desktop: icon size, sort order, change background from the desktop menu
+- [x] Desktop: icon size, sort order, change background from the desktop menu
+- [ ] Desktop: wallpaper slideshow, light/dark background pairs
 - [ ] Files: sort by duration, thumbnail cache
 - [ ] Video Player: play while converting
 - [ ] Sound Recorder: trim, system audio
